@@ -18,13 +18,13 @@ When a channel crosses a limit, the firmware commands the corresponding relay to
 
 ### Normal-operation demo
 
-![Normal-operation dashboard mockup with all three relays off](images/dashboard-normal-demo.png)
+![Normal-operation dashboard mockup with all three relays off](image/dashboard-normal-demo.png)
 
 This mockup uses sample readings within the configured limits to illustrate the normal dashboard state. All three channels show **RELAY OFF**, meaning the firmware is not commanding a trip.
 
 ### Fault view
 
-![Dashboard showing a system fault and tripped relay states](images/Three_Phase_Dashboard.jpg)
+![Dashboard showing a system fault and tripped relay states](image/Three_Phase_Dashboard.jpg)
 
 The original dashboard capture shows how the interface reports faults. The R and Y cards display **OVERCURRENT**, and the B card displays **OVERVOLTAGE**. All three cards show **RELAY TRIPPED**. These are the readings and states displayed by the dashboard in that capture.
 
