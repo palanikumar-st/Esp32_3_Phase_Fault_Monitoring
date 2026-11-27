@@ -18,7 +18,7 @@ When a channel crosses a limit, the firmware commands the corresponding relay to
 
 ### Normal-operation demo
 
-![Normal-operation dashboard mockup with all three relays off](image/dashboard-normal-demo.png)
+![Normal-operation dashboard mockup with all three relays off](image/dashboard-normal-demo.jpg)
 
 This mockup uses sample readings within the configured limits to illustrate the normal dashboard state. All three channels show **RELAY OFF**, meaning the firmware is not commanding a trip.
 
