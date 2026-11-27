@@ -4,7 +4,7 @@ An ESP32-based prototype for monitoring voltage, current, and frequency across t
 
 ## Hardware Prototype
 
-![ESP32 prototype with voltage sensors, current sensors, and relay modules](images/Three_Phase_Monitoring.jpg)
+![ESP32 prototype with voltage sensors, current sensors, and relay modules](image/Three_Phase_Monitoring.jpg)
 
 The prototype uses an ESP32, three ACS712 current sensor modules, three ZMPT101B voltage sensor modules, and three relay channels. Each phase has its own sensor inputs and relay output.
 
